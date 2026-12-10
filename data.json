@@ -105,6 +105,50 @@
     "7": "2026-11-24"
    },
    "updated": "2026-12-04T18:50:57.253Z"
+  },
+  "2026-12": {
+   "items": [
+    {
+     "id": "clean",
+     "name": "Почистване",
+     "fixed": true,
+     "hasQty": true,
+     "qty": 2,
+     "price": 30
+    },
+    {
+     "id": "lift",
+     "name": "Асансьор",
+     "fixed": true,
+     "qty": 1,
+     "price": 60
+    },
+    {
+     "id": "power",
+     "name": "Ток (общи части)",
+     "fixed": true,
+     "qty": 1,
+     "price": ""
+    },
+    {
+     "id": "liftpower",
+     "name": "Ток асансьор",
+     "fixed": true,
+     "qty": 1,
+     "price": ""
+    },
+    {
+     "id": "other",
+     "name": "Други",
+     "fixed": false,
+     "qty": 1,
+     "price": ""
+    }
+   ],
+   "paid": {
+    "1": "2026-12-10"
+   },
+   "updated": "2026-12-10T15:43:55.925Z"
   }
  }
 }
