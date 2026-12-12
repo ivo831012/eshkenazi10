@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="bg.anastasov.eshkenazi10.Shots" tests="8" skipped="0" failures="0" errors="0" timestamp="2026-12-12T11:14:46" hostname="ip-10-0-131-203" time="9.916">
+  <properties/>
+  <testcase name="mainDark" classname="bg.anastasov.eshkenazi10.Shots" time="7.532"/>
+  <testcase name="docs" classname="bg.anastasov.eshkenazi10.Shots" time="0.586"/>
+  <testcase name="edit" classname="bg.anastasov.eshkenazi10.Shots" time="0.397"/>
+  <testcase name="lock" classname="bg.anastasov.eshkenazi10.Shots" time="0.286"/>
+  <testcase name="main" classname="bg.anastasov.eshkenazi10.Shots" time="0.325"/>
+  <testcase name="vault" classname="bg.anastasov.eshkenazi10.Shots" time="0.245"/>
+  <testcase name="reminders" classname="bg.anastasov.eshkenazi10.Shots" time="0.312"/>
+  <testcase name="settings" classname="bg.anastasov.eshkenazi10.Shots" time="0.233"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
