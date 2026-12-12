@@ -8,6 +8,9 @@ on:
       - ".github/workflows/android-shots.yml"
   workflow_dispatch:
 
+permissions:
+  contents: write
+
 jobs:
   shots:
     runs-on: ubuntu-latest
@@ -30,11 +33,14 @@ jobs:
           curl -fsSL -o app/src/main/res/font/manrope.ttf "https://github.com/google/fonts/raw/main/ofl/manrope/Manrope%5Bwght%5D.ttf"
       - name: Снимки
         run: gradle testDebugUnitTest --no-daemon --stacktrace
-      - uses: actions/upload-artifact@v4
+      - name: Качи снимките в клона shots
         if: always()
-        with:
-          name: shots
-          path: |
-            android/app/build/shots
-            android/app/build/reports/tests
-          retention-days: 7
+        run: |
+          mkdir -p /tmp/shots && cp -r app/build/shots/. /tmp/shots/ 2>/dev/null || true
+          cp -r app/build/test-results /tmp/shots/test-results 2>/dev/null || true
+          cd /tmp/shots
+          git init -q -b shots
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add -A && git commit -q -m "Снимки ${GITHUB_SHA::7}" || exit 0
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${GITHUB_REPOSITORY}.git" shots
