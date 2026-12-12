@@ -57,42 +57,42 @@
      "name": "Почистване",
      "fixed": true,
      "hasQty": true,
-     "qty": 2,
+     "qty": "2",
      "price": "30"
     },
     {
      "id": "lift",
      "name": "Асансьор",
      "fixed": true,
-     "qty": 1,
+     "qty": "1",
      "price": "60"
     },
     {
      "id": "power",
      "name": "Ток (общи части)",
      "fixed": true,
-     "qty": 1,
+     "qty": "1",
      "price": "37,34"
     },
     {
      "id": "liftpower",
      "name": "Ток асансьор",
      "fixed": true,
-     "qty": 1,
+     "qty": "1",
      "price": "11,22"
     },
     {
      "id": "other",
      "name": "Препарат ",
      "fixed": false,
-     "qty": 1,
+     "qty": "1",
      "price": "8,5"
     },
     {
      "id": "omx1yns6c",
-     "name": "Сол калци ",
+     "name": "Сол калций",
      "fixed": false,
-     "qty": 1,
+     "qty": "1",
      "price": "45"
     }
    ],
@@ -105,7 +105,7 @@
     "6": "2026-11-24",
     "7": "2026-11-24"
    },
-   "updated": "2026-12-12T20:27:15.618Z"
+   "updated": "2026-12-12T22:16:14.701215Z"
   },
   "2026-12": {
    "items": [
