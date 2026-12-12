@@ -128,7 +128,7 @@
      "name": "Ток (общи части)",
      "fixed": true,
      "qty": 1,
-     "price": ""
+     "price": "40"
     },
     {
      "id": "liftpower",
@@ -146,7 +146,7 @@
     }
    ],
    "paid": {},
-   "updated": "2026-12-10T15:43:56.578Z"
+   "updated": "2026-12-12T12:04:01.895Z"
   }
  },
  "vault": {
@@ -155,6 +155,6 @@
   "iter": 210000,
   "salt": "yZbA0WjC9rMFft3X0AVkrw==",
   "iv": "prU5f53cJzl1BT8K",
-  "ct": "Jaq7QCczXoF8AZvvYjsScfpYU9PBrIBgYs4IZvBNOJpbP30K40Shi6jd7aUQWHd9A6ZpudkDiQPfUU+AIjx755oa8wHtB5F13xOO3YoHw8P9V\/R\/Dtd5Dy7iZqiE0\/MbYXXNpBIyUY\/KnSz8lNI+X1uWdwqhDAGyngcvCaKQPYKexIdPs29dAy3D4a3P+oGGGn7emi4M\/ytLUjfaqZJTwvdzWGcXyBT\/t1YZFZP0xtQC39M\/oL\/KpU9yvg3sciq\/RWyTy2cvYc8GT9DePGeBKWdQs0edd9vIfUKZ1vV9hjJlxIMhc8J0wdeDD78J8D6mBo7tdPj\/tK9WcWTILEmX8QBTlB8islRwylEms59lytVyzcIbA4kV3j5Go5H22gji7jFxp03QIQUwApRz69zg276mR7xW0Ol6sl8o5zamPrc0cCARcdY\/coFqPVd22YYIzCLigirY34RV0fy+wS5pi\/HZk2IE8vWWCyZ6eewJ8uzWjh2FTBpxVZevGwA7afWoZCRPqfwKYk3UY9EQhtKw\/YgAYt9CTP9A96ryycmpxRY80eC5JiRASGhuByX5Yc7mHqKYFK9AFqSM0y1tL\/GamPvwZZlFzEkSHNeNYzstfq+NOIQhhUKWtX+6GFCwgLaZXkgZORkPV\/ax1kQrzMsnYs5tFpKGm1itPbIlseOJUuKLHsy5C90\/+T1075exkd15byTZ+GkE3N0ip\/h3JVvg6r4XmYL7NJczjqFJYRcmnL7EarkRfKHH6ws05FMcirzlVnMUJtRG6qXXg7cYgksSmiLFhSikLLtD\/93yADA8v8e6LJkOO2eIUHifWRraO70017TWFrewJp8k0KkbqUUofNlcPIIetAH34xxia7DA0BdYOeZJ6wLFV8dMs2TfIdFgzz3gfY1YCyFdmdyz4VKShEbahRTGYY+Lkx6tl1evMjiBMXVrkn5HYJlfC\/5NtGZfGiq1mKqb3as="
+  "ct": "Jaq7QCczXoF8AZvvYjsScfpYU9PBrIBgYs4IZvBNOJpbP30K40Shi6jd7aUQWHd9A6ZpudkDiQPfUU+AIjx755oa8wHtB5F13xOO3YoHw8P9V/R/Dtd5Dy7iZqiE0/MbYXXNpBIyUY/KnSz8lNI+X1uWdwqhDAGyngcvCaKQPYKexIdPs29dAy3D4a3P+oGGGn7emi4M/ytLUjfaqZJTwvdzWGcXyBT/t1YZFZP0xtQC39M/oL/KpU9yvg3sciq/RWyTy2cvYc8GT9DePGeBKWdQs0edd9vIfUKZ1vV9hjJlxIMhc8J0wdeDD78J8D6mBo7tdPj/tK9WcWTILEmX8QBTlB8islRwylEms59lytVyzcIbA4kV3j5Go5H22gji7jFxp03QIQUwApRz69zg276mR7xW0Ol6sl8o5zamPrc0cCARcdY/coFqPVd22YYIzCLigirY34RV0fy+wS5pi/HZk2IE8vWWCyZ6eewJ8uzWjh2FTBpxVZevGwA7afWoZCRPqfwKYk3UY9EQhtKw/YgAYt9CTP9A96ryycmpxRY80eC5JiRASGhuByX5Yc7mHqKYFK9AFqSM0y1tL/GamPvwZZlFzEkSHNeNYzstfq+NOIQhhUKWtX+6GFCwgLaZXkgZORkPV/ax1kQrzMsnYs5tFpKGm1itPbIlseOJUuKLHsy5C90/+T1075exkd15byTZ+GkE3N0ip/h3JVvg6r4XmYL7NJczjqFJYRcmnL7EarkRfKHH6ws05FMcirzlVnMUJtRG6qXXg7cYgksSmiLFhSikLLtD/93yADA8v8e6LJkOO2eIUHifWRraO70017TWFrewJp8k0KkbqUUofNlcPIIetAH34xxia7DA0BdYOeZJ6wLFV8dMs2TfIdFgzz3gfY1YCyFdmdyz4VKShEbahRTGYY+Lkx6tl1evMjiBMXVrkn5HYJlfC/5NtGZfGiq1mKqb3as="
  }
 }
