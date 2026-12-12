@@ -32,7 +32,7 @@ jobs:
           curl -fsSL -o app/src/main/res/font/unbounded.ttf "https://github.com/google/fonts/raw/main/ofl/unbounded/Unbounded%5Bwght%5D.ttf"
           curl -fsSL -o app/src/main/res/font/manrope.ttf "https://github.com/google/fonts/raw/main/ofl/manrope/Manrope%5Bwght%5D.ttf"
       - name: Снимки
-        run: gradle testDebugUnitTest --no-daemon --stacktrace
+        run: gradle testDebugUnitTest -Proborazzi.test.record=true --no-daemon --stacktrace
       - name: Качи снимките в клона shots
         if: always()
         run: |
