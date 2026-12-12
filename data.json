@@ -148,5 +148,13 @@
    "paid": {},
    "updated": "2026-12-10T15:43:56.578Z"
   }
+ },
+ "vault": {
+  "v": 1,
+  "kdf": "PBKDF2-SHA256",
+  "iter": 210000,
+  "salt": "yZbA0WjC9rMFft3X0AVkrw==",
+  "iv": "cEg/K4wmaEi5zO5Q",
+  "ct": "AeSrSPar0l2cmpnjrITUcrUi0zIXx4O0A+H/z0YRmnZ/baDHnTikpMzOB0jAXgIIrA2JImSqemY="
  }
 }
