@@ -88,10 +88,11 @@ val DarkPal = Pal(
 val LocalPal = staticCompositionLocalOf { LightPal }
 
 /* ---------- type ---------- */
-private fun uFont(w: Int) = Font(R.font.unbounded, weight = FontWeight(w), variationSettings = FontVariation.Settings(FontVariation.weight(w)))
-private fun mFont(w: Int) = Font(R.font.manrope, weight = FontWeight(w), variationSettings = FontVariation.Settings(FontVariation.weight(w)))
-val Display = FontFamily(uFont(500), uFont(700))
-val Body = FontFamily(mFont(400), mFont(500), mFont(600), mFont(700), mFont(800))
+val Display = FontFamily(Font(R.font.unbounded_500, FontWeight(500)), Font(R.font.unbounded_700, FontWeight(700)))
+val Body = FontFamily(
+    Font(R.font.manrope_400, FontWeight(400)), Font(R.font.manrope_500, FontWeight(500)), Font(R.font.manrope_600, FontWeight(600)),
+    Font(R.font.manrope_700, FontWeight(700)), Font(R.font.manrope_800, FontWeight(800))
+)
 
 fun disp(size: TextUnit, color: Color = Color.Unspecified) = TextStyle(fontFamily = Display, fontWeight = FontWeight.Bold, fontSize = size, color = color)
 fun body(size: TextUnit = 15.sp, weight: Int = 600, color: Color = Color.Unspecified) = TextStyle(fontFamily = Body, fontWeight = FontWeight(weight), fontSize = size, color = color)

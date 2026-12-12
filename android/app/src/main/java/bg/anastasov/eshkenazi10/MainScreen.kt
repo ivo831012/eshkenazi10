@@ -79,7 +79,7 @@ fun Poster(key: String, onPrev: () -> Unit, onNext: () -> Unit, onPiggy: () -> U
                 Column(Modifier.weight(1f)) {
                     Text("МЕСЕЧНИ РАЗХОДИ", style = label(P.amber).copy(fontSize = 12.sp))
                     Spacer(Modifier.height(6.dp))
-                    Text("Ешкенази 10", style = disp(34.sp, Color.White), maxLines = 1, softWrap = false, overflow = TextOverflow.Visible)
+                    Text("Ешкенази 10", style = disp(28.sp, Color.White), maxLines = 1, softWrap = false, overflow = TextOverflow.Visible)
                     Spacer(Modifier.height(10.dp))
                     MonthPill(key, onPrev, onNext)
                 }
@@ -236,7 +236,7 @@ private fun AptCell(n: Int, paid: Boolean, modifier: Modifier) {
         pop.animateTo(1.12f, tween(160)); pop.animateTo(1f, spring(dampingRatio = 0.35f, stiffness = Spring.StiffnessMedium))
     }
     Column(
-        modifier.scale(pop.value).clip(RoundedCornerShape(14.dp)).background(bg).border(1.5.dp, br, RoundedCornerShape(14.dp)).padding(horizontal = 9.dp, vertical = 9.dp),
+        modifier.scale(pop.value).clip(RoundedCornerShape(14.dp)).background(bg).border(1.5.dp, br, RoundedCornerShape(14.dp)).padding(horizontal = 7.dp, vertical = 9.dp),
         verticalArrangement = Arrangement.spacedBy(6.dp)
     ) {
         Row(verticalAlignment = Alignment.Bottom) {
@@ -244,11 +244,7 @@ private fun AptCell(n: Int, paid: Boolean, modifier: Modifier) {
             Spacer(Modifier.width(4.dp))
             Text("ап.", style = body(11.sp, 700, P.light))
         }
-        Row(verticalAlignment = Alignment.CenterVertically) {
-            Ic(if (paid) Ico.check else Ico.cross, if (paid) P.green else P.red, 12.dp)
-            Spacer(Modifier.width(3.dp))
-            Text(if (paid) "Платено" else "Неплатено", style = body(10.sp, 800, if (paid) P.green else P.red), maxLines = 1, softWrap = false)
-        }
+        Text(if (paid) "Платено" else "Неплатено", style = body(10.sp, 800, if (paid) P.green else P.red).copy(letterSpacing = (-0.2).sp), maxLines = 1, softWrap = false)
     }
 }
 
