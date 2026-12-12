@@ -71,8 +71,8 @@ fun App(openVaultAtStart: Boolean) {
         var tokenAsk by remember { mutableStateOf<(() -> Unit)?>(null) }
         var wiggle by remember { mutableIntStateOf(0) }
 
-        LaunchedEffect(Unit) { while (true) { if (!edit) Store.refresh(); delay(180_000) } }
-        LaunchedEffect(Unit) { delay(1500); Store.checkUpdate() }
+        LaunchedEffect(Unit) { if (!Store.offline) while (true) { if (!edit) Store.refresh(); delay(180_000) } }
+        LaunchedEffect(Unit) { if (!Store.offline) { delay(1500); Store.checkUpdate() } }
 
         BackHandler(enabled = edit || vault || settings) { when { settings -> settings = false; vault -> vault = false; else -> edit = false } }
 

@@ -36,6 +36,8 @@ object Store {
     var toast by mutableStateOf<Pair<String, Long>?>(null)
     var update by mutableStateOf<Gh.Release?>(null)
     var updateChecked by mutableStateOf(false)
+    /** Screenshot tests run without network. */
+    var offline = false
 
     private val prefs get() = app.getSharedPreferences("e10", Context.MODE_PRIVATE)
     private val cacheFile get() = File(app.filesDir, "data.json")
